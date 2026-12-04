@@ -31,8 +31,8 @@ profile, it is matched to each programme's entry requirements, and one applicati
 universities, with portals for agents and universities. I am also the founder of 100B Studio, a
 full-stack engineering studio.
 
-Before that I built the five products behind [TwoHearts](https://twohearts.vn/), which lets
-restaurants, cafes, homestays, tours and small brands in Vietnam sell inside ChatGPT for 5 to 10
+I am also a full-stack developer at [TwoHearts](https://twohearts.vn/), where I built the five
+products that let restaurants, cafes, homestays, tours and small brands in Vietnam sell inside ChatGPT for 5 to 10
 percent instead of the quarter to a third delivery platforms take. I was Country Lead for
 [Agora](https://agora.io) in Vietnam, and a full-stack engineer at [The Vorld](https://thevorld.com),
 building Solana web3 infrastructure and the game integrations that put it on Twitch and YouTube.
@@ -51,7 +51,7 @@ twinning programme with the University of the West of England.
 | **End-to-end builder** | From the first mockup to deployed infrastructure, I own the whole pipeline. |
 | **Technical leadership** | Led 5 teams to national hackathons and mentored 20+ developers at GDGoC. |
 | **Research to production** | Co-authored two papers: GoiBERT, compact Vietnamese language models (arXiv, 2026), and an AIoT smart locker study (VNICT 2024), and built the locker product behind it. |
-| **Trusted to lead** | CTO at Admission Sorted and founder of 100B Studio, after building the TwoHearts platform. |
+| **Trusted to lead** | CTO at Admission Sorted, founder of 100B Studio, and builder of the TwoHearts platform. |
 
 ## Selected work
 
@@ -80,7 +80,7 @@ twinning programme with the University of the West of England.
 | Admission Sorted | Chief Technology Officer | Feb 2026 to Present |
 | 100B Studio | Founder | 2026 to Present |
 | UpYouth | Technical member, volunteer | Jun 2026 to Present |
-| TwoHearts Technology | Full-Stack Developer | Apr 2026 to Oct 2026, full-time |
+| TwoHearts Technology | Full-Stack Developer | Apr 2026 to Present, full-time |
 | Agora | Country Lead, previously Ambassador | Mar 2026 to Aug 2026 |
 | The Vorld | Full-Stack Engineer | Oct 2025 to Apr 2026 |
 | ZeroLync | Freelance Smart Contract Developer | Oct 2025 to Nov 2025 |
